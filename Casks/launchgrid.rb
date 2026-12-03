@@ -1,6 +1,6 @@
 cask "launchgrid" do
-  version "1.5.0"
-  sha256 "5d605ea1c9f5fa2e0975dafaa9b730e397cec1342d9c8604a2cb996f9d519d28"
+  version "1.6.0"
+  sha256 "30cb73241e24b87f5147c6f528f7b9597fba86c3242939afb5d21afca9fc8dd5"
 
   url "https://github.com/sglavoie/LaunchGrid/releases/download/v#{version}/LaunchGrid.zip"
   name "LaunchGrid"
