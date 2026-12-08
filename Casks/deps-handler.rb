@@ -3,25 +3,25 @@ cask "deps-handler" do
   # Short command alias for deps-handler.
   binary "deps-handler", target: "dh"
 
-  version "0.7.0"
+  version "0.8.0"
 
   on_macos do
     on_arm do
-      sha256 "1d135208482432363915bd2a84d20332fbacfad7bbb5460f4fc094fbfa5bffad"
+      sha256 "785531552e9e41a2ed4fad52d0f914c3fb5adc1db0b67e6b65c72331225d5a03"
       url "https://github.com/sglavoie/deps-handler/releases/download/v#{version}/deps-handler_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "36f1b0adad975a97dfae3db7fa0f3c87efd0933a1d4081781ebfee4fa3ceaa2f"
+      sha256 "135141d5ebf9670cdb50f46bd632d1c83e42f02d94d8fc20ac5a56c3f37272bf"
       url "https://github.com/sglavoie/deps-handler/releases/download/v#{version}/deps-handler_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "b8788b7e57abb10767a2ad838505f90f1db58e26afb9237c02c91241919e193e"
+      sha256 "d2aa41a338d920d450b4391fd864012d38fc5df5835c8beab284f85af8442f56"
       url "https://github.com/sglavoie/deps-handler/releases/download/v#{version}/deps-handler_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "9375637891854469839fcb0984eb7a7a78890c1e59fc2b40fd9e8ce356b2bdec"
+      sha256 "12beec76a31ed1128f6c2354ae25a8f63dc6e19af6b29907a0cdc303aba19cf9"
       url "https://github.com/sglavoie/deps-handler/releases/download/v#{version}/deps-handler_#{version}_linux_amd64.tar.gz"
     end
   end
